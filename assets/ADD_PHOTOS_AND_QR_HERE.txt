@@ -1,1 +1,0 @@
-Add couple-hero.jpg here. Add honeymoon-qr.png here after updating the QR block in index.html.
