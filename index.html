@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f4ec">
+<meta name="description" content="Bindu & Venkata Sai invite you to celebrate their wedding reception.">
+<title>Bindu & Venkata Sai | A Celebration of Love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ivory:#f8f4ec;--paper:#fffdf8;--gold:#a88b5c;--gold-light:#d8c39a;
+ --gold-pale:#e9dfcb;--ink:#382c28;--muted:#786b60;--wine:#67464a;
+ --line:#d9cdb8;--serif:"Cormorant Garamond",Georgia,serif;
+ --script:"Great Vibes",cursive;--sans:"Montserrat",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.55}
+a{color:inherit}
+.topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold-light),var(--gold),transparent)}
+.nav{position:sticky;top:0;z-index:20;display:flex;justify-content:center;align-items:center;gap:clamp(14px,4vw,42px);padding:15px 12px;background:#f8f4ecf2;backdrop-filter:blur(14px);border-bottom:1px solid #d9cdb899}
+.nav a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 5px;font:600 10px var(--sans);letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;color:#62544b}
+.nav a:hover{color:var(--gold)}
+.hero{min-height:calc(100svh - 54px);position:relative;display:grid;place-items:center;text-align:center;color:#493629;background:linear-gradient(180deg,#f8f1e6a8 0%,#f8f1e65c 55%,#f8f1e6a8 100%),url("assets/royal-arch-bg.png") center 48%/cover no-repeat;padding:70px 22px 58px}
+.hero:before{content:"";position:absolute;inset:15px;border:1px solid #a88b5c;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:23px;border:1px solid #a88b5c66;pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:850px;text-shadow:0 1px 10px #fff8}
+.eyebrow,.kicker,.micro{font:500 9px var(--sans);letter-spacing:3px;text-transform:uppercase}
+.eyebrow{color:#75582f}
+.hero h1{font:400 clamp(56px,11vw,112px)/.88 var(--serif);margin:28px 0 17px;letter-spacing:-2px}
+.hero .amp{font:400 .75em var(--script);color:#a77d35;padding:0 7px}
+.hero-sub{font:500 9px var(--sans);letter-spacing:3px;line-height:2;color:#493629}
+.hero-date{display:inline-block;margin-top:32px;padding:12px 22px;border-top:1px solid #a88b5c;border-bottom:1px solid #a88b5c;font:500 10px var(--sans);letter-spacing:3px}
+.hero-location{margin-top:15px;font:400 9px var(--sans);letter-spacing:3px;text-transform:uppercase;color:#75582f}
+.ornament{display:flex;align-items:center;justify-content:center;gap:13px;color:var(--gold);margin:0 auto 15px}
+.ornament:before,.ornament:after{content:"";width:54px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.ornament:after{transform:scaleX(-1)}
+.ornament span{font-size:17px}
+section{padding:clamp(64px,9vw,108px) 22px;text-align:center}
+.section-inner{max-width:900px;margin:0 auto}
+.kicker{color:var(--gold);letter-spacing:3px}
+h2{font:400 clamp(40px,7vw,64px)/1 var(--serif);margin:15px 0 19px;color:var(--ink)}
+.scriptline{font:400 clamp(30px,5vw,43px) var(--script);color:var(--gold);margin:0 0 12px}
+.intro{max-width:590px;margin:0 auto;color:var(--muted);font-size:21px;line-height:1.55}
+.story{background:var(--paper)}
+.photo-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;max-width:850px;margin:46px auto 0;align-items:center}
+.photo-frame{padding:9px;border:1px solid var(--line);background:#fffdf9;box-shadow:0 16px 40px #55422b12}
+.photo-frame:first-child{transform:translateY(14px)}
+.photo-frame img{display:block;width:100%;height:clamp(270px,48vw,490px);object-fit:cover;object-position:center 35%}
+.photo-frame:nth-child(2) img{height:clamp(240px,42vw,420px)}
+.caption{font:400 25px var(--script);color:var(--gold);margin:13px 0 4px}
+.details{background:linear-gradient(180deg,#f1e9dc,#f8f4ec)}
+.detail-card{max-width:780px;margin:38px auto 0;padding:clamp(26px,5vw,52px);border:1px solid var(--gold);outline:1px solid #d9cdb866;outline-offset:7px;background:#fbf8f1}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 18px;margin:10px 0 32px}
+.detail{padding:12px}
+.detail-label{font:500 9px var(--sans);letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.detail-value{font:500 clamp(23px,4vw,30px)/1.15 var(--serif);color:var(--ink)}
+.detail-wide{grid-column:1/-1;border-top:1px solid var(--line);padding-top:27px}
+.address{font:400 12px/1.9 var(--sans);color:var(--muted);margin:10px 0 0}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 25px;background:var(--wine);border:1px solid var(--wine);color:#fffaf2;text-decoration:none;font:500 9px var(--sans);letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:.2s}
+.button:hover{background:transparent;color:var(--wine)}
+.button:disabled{opacity:.6;cursor:wait}
+.rsvp-section{background:var(--paper)}
+.rsvp-intro{max-width:550px;margin:0 auto;color:var(--muted);font-size:18px;line-height:1.6}
+.form-wrap{max-width:650px;margin:36px auto 0;text-align:left;padding:clamp(24px,5vw,48px);background:#fbf8f1;border:1px solid var(--line);box-shadow:0 18px 55px #55422b0d;position:relative}
+.form-wrap:before{content:"";position:absolute;inset:8px;border:1px solid #e8dfcf;pointer-events:none}
+.form-inner{position:relative}
+.form-title{text-align:center;font:400 34px var(--script);color:var(--gold);margin:0 0 20px}
+label,.legend{display:block;font:500 9px var(--sans);letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:19px 0 9px}
+input[type=text],input:not([type]),select,textarea{width:100%;padding:14px 13px;border:1px solid #d9cdb8;background:#fffdf9;color:var(--ink);font:400 13px var(--sans);border-radius:0;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 2px #a88b5c1a}
+fieldset{border:0;padding:0;margin:21px 0}
+legend{padding:0;margin-bottom:12px}
+.choices{display:flex;gap:18px;flex-wrap:wrap}
+.choices label{display:flex;align-items:center;gap:8px;margin:4px 0;text-transform:none;letter-spacing:0;font:400 13px var(--sans);color:var(--ink)}
+.choices input{accent-color:var(--gold)}
+.hidden{display:none!important}
+.hint{font:400 10px/1.8 var(--sans);color:var(--muted)}
+.status{margin-top:14px;font:500 11px/1.7 var(--sans);color:var(--wine);min-height:18px}
+.submit-row{text-align:center;margin-top:22px}
+.gift{background:#eee5d7}
+.gift-card{max-width:620px;margin:30px auto 0;padding:clamp(25px,5vw,44px);background:#faf7f0;border:1px solid var(--gold-pale);outline:1px solid #d8c39a66;outline-offset:6px}
+.gift-card p{font-size:19px;line-height:1.6;color:var(--muted)}
+.qr{display:block;width:190px;max-width:100%;height:auto;margin:22px auto 13px;border:1px solid var(--line);padding:8px;background:white}
+.qr-note{font:400 9px var(--sans);letter-spacing:1px;color:var(--muted)}
+.footer{padding:56px 20px 48px;text-align:center;background:#3c302d;color:#f8f1e5}
+.footer .names{font:400 clamp(33px,6vw,46px) var(--serif)}
+.footer .signoff{font:400 29px var(--script);color:#d8c39a;margin:8px 0 16px}
+.footer p{font:500 8px var(--sans);letter-spacing:2.5px;color:#d6c8b2}
+.footer .small{margin-top:24px;font:400 9px var(--sans);letter-spacing:1px;color:#bdae9b}
+@media(max-width:600px){
+ .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px 6px;padding:7px 10px}.nav a{min-height:42px;padding:8px 2px;font-size:9px;letter-spacing:.7px;white-space:nowrap;border:1px solid #d9cdb866;background:#fffdf866}
+ .hero{min-height:78svh;background-position:54% center;padding:55px 18px}
+ .hero:before{inset:11px}.hero:after{inset:17px}
+ .photo-grid{grid-template-columns:1fr;gap:18px;max-width:430px}
+ .photo-frame:first-child{transform:none}
+ .photo-frame img,.photo-frame:nth-child(2) img{height:390px}
+ .detail-grid{grid-template-columns:1fr;gap:8px}
+ .detail-wide{grid-column:auto}
+ .detail-card{padding:28px 20px}
+ .choices{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Royal wedding invitation film */
+.film-section{background:linear-gradient(180deg,#f8f4ec 0%,#f1e9d9 100%);padding:44px 18px 54px;text-align:center}
+.film-inner{width:min(100%,1080px);margin:0 auto}
+.film-frame{position:relative;padding:8px;border:1px solid var(--gold);background:#fffdf8;box-shadow:0 16px 42px #6b55301a}
+.film-frame:before{content:"";position:absolute;inset:14px;border:1px solid #d8c39a66;pointer-events:none;z-index:1}
+.film-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#21180f}
+.film-caption{font:400 30px var(--script);color:var(--gold);margin:16px 0 0}
+.film-note{font:500 9px var(--sans);letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:7px 0 0}
+@media(max-width:600px){.film-section{padding:32px 12px 40px}.film-frame{padding:5px}.film-frame:before{inset:9px}.film-caption{font-size:27px}}
+
+
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:#fffdf8;color:var(--ink);padding:10px 14px;border:2px solid var(--gold);font:600 12px var(--sans)}.skip-link:focus{top:8px}
+/* Mobile readability and keyboard accessibility */
+:focus-visible{outline:3px solid #8a6a3d;outline-offset:3px}
+.button{font-size:11px;letter-spacing:1.4px}
+label,.legend{font-size:10px;letter-spacing:1.2px}
+.choices label{font-size:14px;min-height:36px}
+input[type=text],input:not([type]),select,textarea{font-size:15px;min-height:48px}
+.hint{font-size:11px}
+@media(max-width:600px){
+ body{font-size:18px}
+ .hero-sub{font-size:10px;letter-spacing:1.7px;line-height:1.9}
+ .hero-date{font-size:11px;letter-spacing:2px}
+ .hero-location{font-size:10px;letter-spacing:2px}
+ .intro{font-size:19px}
+ .rsvp-intro{font-size:17px}
+ .film-video{aspect-ratio:16/9}
+ .film-note{font-size:10px;letter-spacing:1px}
+}
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#invitation">Skip to invitation</a>
+<div class="topline"></div>
+<nav class="nav" aria-label="Main navigation">
+ <a href="#wedding-film">Film</a><a href="#invitation">Invitation</a><a href="#story">Our Story</a><a href="#details">The Celebration</a><a href="#rsvp">RSVP</a><a href="#gift">Our Next Chapter</a>
+</nav>
+
+<section class="film-section" id="wedding-film" aria-label="Wedding invitation film">
+ <div class="film-inner">
+  <div class="ornament"><span>✧</span></div>
+  <div class="kicker">A little film of our forever</div>
+  <h2>Our Wedding Invitation</h2>
+  <div class="film-frame">
+   <video class="film-video" controls playsinline preload="metadata" poster="assets/royal-arch-bg.png">
+    <source src="assets/wedding-invitation.mp4" type="video/mp4">
+    Your browser does not support the video element.
+   </video>
+  </div>
+  <p class="film-caption">Together, forever</p>
+  <p class="film-note">Tap play to watch our invitation again</p>
+ </div>
+</section>
+
+<header class="hero" id="invitation">
+ <div class="hero-inner">
+  <div class="eyebrow">Together with our families</div>
+  <h1>Bindu <span class="amp">&</span><br>Venkata Sai</h1>
+  <div class="hero-sub">WITH JOY IN OUR HEARTS<br>WE INVITE YOU TO CELEBRATE WITH US</div>
+  <div class="hero-date" id="heroDate">10 · 04 · 2027</div>
+  <div class="hero-location" id="heroLocation">Bengaluru · India</div>
+ </div>
+</header>
+
+<section class="story" id="story">
+ <div class="section-inner">
+  <div class="ornament"><span>✧</span></div>
+  <div class="kicker">A beautiful beginning</div>
+  <h2>With love, we invite you</h2>
+  <p class="intro">Some moments become even more meaningful when shared with the people who mean the most. We would be delighted to have you with us as we celebrate this beautiful beginning.</p>
+  <div class="photo-grid">
+   <div class="photo-frame"><img src="assets/couple-hero.jpg" alt="Bindu and Venkata Sai"><div class="caption">Together, forever</div></div>
+   <div class="photo-frame"><img src="assets/couple-second.jpg" alt="Bindu and Venkata Sai in traditional attire"><div class="caption">Our story, our joy</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="details" id="details">
+ <div class="section-inner">
+  <div class="ornament"><span>❧</span></div>
+  <div class="kicker">The day we celebrate</div>
+  <h2>Save the date</h2>
+  <p class="scriptline">A gathering of love & blessings</p>
+  <div class="detail-card">
+   <div class="detail-grid">
+    <div class="detail"><div class="detail-label">The date</div><div class="detail-value" id="detailDate">Saturday<br>10 April 2027</div></div>
+    <div class="detail"><div class="detail-label">The time</div><div class="detail-value" id="detailTime">1:00 PM – 5:00 PM</div></div>
+    <div class="detail detail-wide"><div class="detail-label">The venue</div><div class="detail-value" id="detailVenue">Domlur Club</div><p class="address" id="detailAddress">3, 4th Main Rd, 2nd Stage, Domlur,<br>Bengaluru, Karnataka 560071</p></div>
+   </div>
+   <a class="button" id="directionsLink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Domlur+Club%2C+3%2C+4th+Main+Rd%2C+Domlur%2C+Bengaluru%2C+Karnataka+560071">View directions</a>
+  </div>
+ </div>
+</section>
+
+<section class="rsvp-section" id="rsvp">
+ <div class="section-inner">
+  <div class="ornament"><span>✧</span></div>
+  <div class="kicker" id="rsvpDeadline">Kindly reply by 6 April 2027</div>
+  <h2>Will you join us?</h2>
+  <p class="rsvp-intro">Your presence would make our celebration all the more special. Kindly share your response below to help us prepare for the day.</p>
+  <div class="form-wrap"><div class="form-inner">
+   <p class="form-title">With warm regards</p>
+   <form id="rsvpForm">
+    <label for="name">Your full name *</label><input id="name" name="name" required autocomplete="name" placeholder="Please enter your name">
+    <fieldset><legend class="legend">Will you be joining us? *</legend><div class="choices">
+     <label><input type="radio" name="attendance" value="Joyfully accepting" required> Joyfully accepting</label>
+     <label><input type="radio" name="attendance" value="Regretfully declining"> Regretfully declining</label>
+    </div></fieldset>
+    <div id="attendingFields" class="hidden" aria-hidden="true">
+     <fieldset><legend class="legend">Are you bringing a plus-one? *</legend><div class="choices">
+      <label><input type="radio" name="plusOne" value="No" required> Just me</label>
+      <label><input type="radio" name="plusOne" value="Yes"> Me + 1 guest</label>
+     </div></fieldset>
+     <label for="food">Your food preference *</label><select id="food" name="food" required><option value="Vegetarian">Vegetarian</option><option value="Non-vegetarian">Non-vegetarian</option></select>
+     <div id="plusFields" class="hidden">
+      <label for="plusName">Plus-one name</label><input id="plusName" name="plusName" placeholder="Guest's name">
+      <label for="plusFood">Plus-one food preference *</label><select id="plusFood" name="plusFood"><option value="Vegetarian">Vegetarian</option><option value="Non-vegetarian">Non-vegetarian</option></select>
+     </div>
+    </div>
+    <label for="message">A note for the couple (optional)</label><textarea id="message" name="message" rows="3" placeholder="Share a little wish with us..."></textarea>
+    <p class="hint">Your response is shared privately with the couple for guest planning. Please submit one response per household.</p>
+    <div class="submit-row"><button class="button" type="submit" id="submitBtn">Send your RSVP</button></div>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+   </form>
+  </div></div>
+ </div>
+</section>
+
+<section class="gift" id="gift">
+ <div class="section-inner">
+  <div class="ornament"><span>❧</span></div>
+  <div class="kicker">A little note about gifts</div>
+  <h2>Our next adventure</h2>
+  <p class="scriptline">Your presence is our greatest present</p>
+  <div class="gift-card">
+   <p>Your presence at our celebration is the greatest gift we could ask for. If you were considering a gift, and would genuinely like to, a contribution towards our honeymoon would help us make memories to last a lifetime.</p>
+   <p>Please know this is entirely optional — we're simply grateful to celebrate with you.</p>
+   <div id="qrArea"><img class="qr" src="assets/honeymoon-qr.png" alt="Honeymoon contribution UPI QR code"><div class="qr-note">SCAN ONLY IF YOU WISH TO CONTRIBUTE</div></div>
+   <p class="hint">No gifts are expected. Your love and blessings mean everything to us.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="footer">
+ <div class="names">Bindu & Venkata Sai</div>
+ <div class="signoff">With love and gratitude</div>
+ <p>WE LOOK FORWARD TO CELEBRATING WITH YOU</p>
+ <div class="small">✧ &nbsp; Bengaluru, India &nbsp; ✧</div>
+</footer>
+
+<script>
+// EDIT ONLY THIS OBJECT when your reception plans change.
+// The RSVP Google Sheets connection below is separate and should remain unchanged.
+const WEDDING_DETAILS = {
+  dateISO: "2027-04-10",
+  dateDisplay: "10 April 2027",
+  time: "1:00 PM – 5:00 PM",
+  venue: "Domlur Club",
+  addressHTML: "3, 4th Main Rd, 2nd Stage, Domlur,<br>Bengaluru, Karnataka 560071",
+  city: "Bengaluru · India",
+  rsvpDeadline: "6 April 2027",
+  mapsQuery: "Domlur Club, 3, 4th Main Rd, 2nd Stage, Domlur, Bengaluru, Karnataka 560071"
+};
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyfa6c52w9EyYROA-qcZIRmJpCcEx1DSGU3LOwdWUmwthMv4hNZxDfNZQQA0mlM1y24/exec";
+
+function renderWeddingDetails(){
+ const d = WEDDING_DETAILS;
+ const date = new Date(d.dateISO + "T12:00:00");
+ const weekday = new Intl.DateTimeFormat("en-IN",{weekday:"long"}).format(date);
+ const shortDate = d.dateISO.split("-").reverse().join(" · ");
+ document.getElementById("heroDate").textContent = shortDate;
+ document.getElementById("heroLocation").textContent = d.city;
+ document.getElementById("detailDate").innerHTML = weekday + "<br>" + d.dateDisplay;
+ document.getElementById("detailTime").textContent = d.time;
+ document.getElementById("detailVenue").textContent = d.venue;
+ document.getElementById("detailAddress").innerHTML = d.addressHTML;
+ document.getElementById("rsvpDeadline").textContent = "Kindly reply by " + d.rsvpDeadline;
+ document.getElementById("directionsLink").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(d.mapsQuery);
+}
+renderWeddingDetails();
+
+const form=document.getElementById("rsvpForm");
+const statusEl=document.getElementById("status");
+const plusFields=document.getElementById("plusFields");
+const attendingFields=document.getElementById("attendingFields");
+const attendanceInputs=[...document.querySelectorAll('input[name="attendance"]')];
+const plusOneInputs=[...document.querySelectorAll('input[name="plusOne"]')];
+const food=document.getElementById("food");
+const plusName=document.getElementById("plusName");
+const plusFood=document.getElementById("plusFood");
+
+function updateAttendanceFields(){
+ const attending=document.querySelector('input[name="attendance"]:checked')?.value==="Joyfully accepting";
+ attendingFields.classList.toggle("hidden",!attending);
+ attendingFields.setAttribute("aria-hidden",String(!attending));
+ attendingFields.querySelectorAll("input,select").forEach(el=>el.disabled=!attending);
+ food.required=attending;
+ plusOneInputs.forEach(el=>el.required=attending);
+ updatePlusOneFields();
+}
+function updatePlusOneFields(){
+ const attending=document.querySelector('input[name="attendance"]:checked')?.value==="Joyfully accepting";
+ const bringing=document.querySelector('input[name="plusOne"]:checked')?.value==="Yes";
+ const show=attending && bringing;
+ plusFields.classList.toggle("hidden",!show);
+ plusFields.setAttribute("aria-hidden",String(!show));
+ plusName.disabled=!show;
+ plusFood.disabled=!show;
+ plusFood.required=show;
+}
+attendanceInputs.forEach(el=>el.addEventListener("change",updateAttendanceFields));
+plusOneInputs.forEach(el=>el.addEventListener("change",updatePlusOneFields));
+updateAttendanceFields();
+form.addEventListener("submit",async e=>{
+ e.preventDefault();
+ const data=Object.fromEntries(new FormData(form).entries());
+ data.submittedAt=new Date().toISOString();
+ const btn=document.getElementById("submitBtn");
+ btn.disabled=true;btn.textContent="Sending…";statusEl.textContent="";
+ try{
+  await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data)});
+  statusEl.textContent="Thank you! Your RSVP has been submitted. We can't wait to celebrate with you.";
+  form.reset();updateAttendanceFields();
+  btn.textContent="RSVP sent";
+ }catch(err){
+  statusEl.textContent="We couldn't send your response. Please try again or contact the couple.";
+  btn.disabled=false;btn.textContent="Send your RSVP";
+ }
+});
+</script>
+</body>
+</html>
